@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session hide & cleanup",
+    "description": "Adds “Hide session” to the session menu (hidden sessions disappear from the sidebar and Context Insights, and “Show hidden sessions” restores them) and “Permanently delete archived session…” for archived sessions. Choose “仅显示已归档” or “全部对话（显示已归档）” in the sidebar filter to open an archived session's menu; after confirmation its log, caches and archive marker are removed and cannot be restored."
+  }
+}

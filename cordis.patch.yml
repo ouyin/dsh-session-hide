@@ -1,0 +1,4 @@
+- insert:
+    - id: archived-session-cleanup
+      name: 'dsh-session-hide'
+      config: {}
