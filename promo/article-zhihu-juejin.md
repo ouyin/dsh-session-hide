@@ -34,6 +34,7 @@
 - 在 DSH 的「插件 → 添加插件」里填 `dsh-session-hide`
 - 或者：`npm install dsh-session-hide`
 - npm 包：<https://www.npmjs.com/package/dsh-session-hide>
+- GitHub 仓库：<https://github.com/ouyin/dsh-session-hide>
 
 适用版本：DSH 0.3.0-rc.5（`engines.dsh: ^0.3.0-rc.5`），MIT 协议，源码开源。
 
@@ -54,6 +55,7 @@
 如果你也在用 DSH，欢迎试试，顺手 star 一下或者提个 issue：
 
 - npm：<https://www.npmjs.com/package/dsh-session-hide>
+- GitHub：<https://github.com/ouyin/dsh-session-hide>
 
 ---
 

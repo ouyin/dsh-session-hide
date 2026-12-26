@@ -4,14 +4,14 @@
 
 给 DeepSeek Harness（DSH）写了个插件 **dsh-session-hide**：会话右键一键「隐藏会话」，侧栏和上下文洞察（dsh-context）同步隐藏，随时可以「显示」恢复；已归档会话可以「永久删除」，把日志、缓存、归档标记一起清掉。DSH 0.3.0-rc.5，MIT 开源。
 
-`npm install dsh-session-hide` / <https://www.npmjs.com/package/dsh-session-hide>
+`npm install dsh-session-hide` / <https://www.npmjs.com/package/dsh-session-hide> / <https://github.com/ouyin/dsh-session-hide>
 
 ## 小红书 / 朋友圈文案
 
 DSH 里会话越攒越多，官方又删不掉怎么办？
 
 我写了个小插件 👇
-✅ 任意会话右键「隐藏会话」→ 侧栏 + 上下文洞察同步消失，@ 还能随时恢复
+✅ 任意会话右键「隐藏会话」→ 侧栏 + 上下文洞察同步消失，还能随时恢复
 ✅ 已归档会话可以永久删除（日志/缓存/归档标记一起清）
 ✅ 中英文界面
 🧩 `dsh-session-hide`，装完即用
