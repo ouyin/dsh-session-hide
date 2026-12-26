@@ -4,6 +4,9 @@
 
 [![npm version](https://img.shields.io/npm/v/dsh-session-hide.svg)](https://www.npmjs.com/package/dsh-session-hide)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-ouyin%2Fdsh--session-hide-181717?logo=github)](https://github.com/ouyin/dsh-session-hide)
+
+**GitHub 仓库**：<https://github.com/ouyin/dsh-session-hide> （欢迎 star / 提 issue）
 
 ## 截图
 
@@ -34,6 +37,7 @@
 ## 安装
 
 - DSH 插件页 →「添加插件」→ 输入 `dsh-session-hide`（或安装 `npm pack` 产出的 `.tgz` / 本目录）。
+- GitHub 源码：<https://github.com/ouyin/dsh-session-hide>
 - 安装后启用该 bundle，刷新页面或重进会话。
 - 需要 DSH 0.3.0-rc.5（`engines.dsh: ^0.3.0-rc.5`）。
 

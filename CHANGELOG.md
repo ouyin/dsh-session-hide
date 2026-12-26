@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Add GitHub repository, homepage and issues links to package metadata and README
+
 ## 0.1.4
 
 - Fix README screenshots on the npm page by serving them from jsDelivr
