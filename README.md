@@ -9,11 +9,11 @@
 
 | 右键菜单：隐藏会话 | 隐藏成功，可点「显示」恢复 |
 |---|---|
-| ![右键菜单：隐藏会话](docs/screenshots/menu-hide.png) | ![隐藏成功的 Toast](docs/screenshots/toast-hide.png) |
+| ![右键菜单：隐藏会话](https://cdn.jsdelivr.net/npm/dsh-session-hide@0.1.4/docs/screenshots/menu-hide.png) | ![隐藏成功的 Toast](https://cdn.jsdelivr.net/npm/dsh-session-hide@0.1.4/docs/screenshots/toast-hide.png) |
 
 | 归档会话菜单：永久删除 | 删除确认框 |
 |---|---|
-| ![已归档会话菜单](docs/screenshots/menu-delete.png) | ![永久删除确认框](docs/screenshots/confirm.png) |
+| ![已归档会话菜单](https://cdn.jsdelivr.net/npm/dsh-session-hide@0.1.4/docs/screenshots/menu-delete.png) | ![永久删除确认框](https://cdn.jsdelivr.net/npm/dsh-session-hide@0.1.4/docs/screenshots/confirm.png) |
 
 ## 功能
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-hide",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "DSH 插件：隐藏会话，并让上下文洞察同步隐藏/移除；永久删除已归档会话。Hide sessions and permanently delete archived sessions for DSH.",
   "license": "MIT",
   "author": "dsh-session-hide contributors",
